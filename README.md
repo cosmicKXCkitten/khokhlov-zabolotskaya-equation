@@ -1,1 +1,1 @@
-# Jupyter Notebook Template (with Docker)
+# Khokhlov-Zabolotskaya equation
